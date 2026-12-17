@@ -5,6 +5,7 @@ const outDir = path.join(process.cwd(), '.output', 'public')
 
 const requiredFiles = [
   'index.html',
+  'id.html',
   'robots.txt',
   'sitemap_index.xml',
   '__sitemap__/en.xml',
@@ -52,6 +53,14 @@ if (fs.existsSync(indexPath)) {
   }
 } else {
   addResult(false, 'index.html checks', 'index.html missing')
+}
+
+const idPath = path.join(outDir, 'id.html')
+if (fs.existsSync(idPath)) {
+  const html = fs.readFileSync(idPath, 'utf8')
+  addResult(/<html[^>]+lang="id"/i.test(html), 'id.html: Indonesian lang attribute')
+  addResult(html.includes('Tentang Saya'), 'id.html: Indonesian content')
+  addResult(/<link[^>]+rel="canonical"[^>]+href="[^"]+\/id"/i.test(html), 'id.html: Canonical link')
 }
 
 const robotsPath = path.join(outDir, 'robots.txt')
