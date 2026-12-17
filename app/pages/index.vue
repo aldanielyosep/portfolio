@@ -567,7 +567,7 @@ const route = useRoute()
 const switchLocalePath = useSwitchLocalePath()
 const siteConfig = useSiteConfig()
 
-const siteUrl = computed(() => siteConfig.url || 'https://danielyosep.dev')
+const siteUrl = computed(() => siteConfig.url || 'https://aldanielyosep.dev')
 const pageTitle = computed(() => t('common.title'))
 const pageDescription = computed(() => t('common.description'))
 const canonicalUrl = computed(() => new URL(route.path || '/', siteUrl.value).toString())
