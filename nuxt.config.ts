@@ -76,7 +76,7 @@ export default defineNuxtConfig({
     },
   },
   site: {
-    url: 'https://danielyosep.dev',
+    url: 'https://aldanielyosep.dev',
     name: 'Daniel Yosep Portfolio',
     description: 'Personal portfolio of Daniel Yosep',
     defaultLocale: 'en',
