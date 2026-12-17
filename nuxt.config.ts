@@ -52,8 +52,8 @@ export default defineNuxtConfig({
     langDir: 'locales',
     vueI18n: './i18n.config.ts',
     locales: [
-      { code: 'en', name: 'English', file: 'en.json' },
-      { code: 'id', name: 'Indonesia', file: 'id.json' },
+      { code: 'en', language: 'en', name: 'English', file: 'en.json' },
+      { code: 'id', language: 'id', name: 'Indonesia', file: 'id.json' },
     ],
     detectBrowserLanguage: {
       useCookie: true,
@@ -61,6 +61,8 @@ export default defineNuxtConfig({
       redirectOn: 'root',
     },
   },
+  // Emit id.html instead of id/index.html so Cloudflare Pages serves /id without a redirect.
+  nitro: { prerender: { autoSubfolderIndex: false } },
   image: {
     format: ['avif', 'webp'],
     quality: 82,
@@ -82,6 +84,9 @@ export default defineNuxtConfig({
   sitemap: {
     enabled: true,
   },
+  // Bundled with @nuxtjs/seo v6; not needed on a static single-page portfolio.
+  skewProtection: { enabled: false },
+  aiReady: { enabled: false },
   robots: {
     groups: [
       {

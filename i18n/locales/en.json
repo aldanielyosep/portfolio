@@ -40,7 +40,7 @@
     "phaseReady": "",
     "hero": {
       "name": "Daniel Yosep",
-      "title": "Engineering Manager and Software Architect",
+      "title": "Forward Deployed Engineer · Fullstack, Cloud & Data",
       "intro": "I design and lead scalable digital products, bridging strong engineering execution with product impact across backend, platform, and AI initiatives.",
       "photoAlt": "Portrait of Daniel Yosep",
       "actions": {
@@ -54,7 +54,7 @@
   "about": {
     "kicker": "About Me",
     "title": "Building reliable systems and growing teams that deliver consistently",
-    "summary": "Engineering Manager with hands-on experience in designing and building scalable backend systems, leading cross-functional teams, and fostering strong engineering practices. Focused on practical software architecture, workflow automation, and the thoughtful adoption of AI to enhance developer productivity",
+    "summary": "Forward Deployed Engineer with a background in engineering management. I take systems from user needs to production across product, code, cloud infrastructure, and data. Focused on practical software architecture, workflow automation, and the thoughtful adoption of AI to enhance developer productivity.",
     "experience": {
       "label": "Experience",
       "value": "{years} years, since July 2015",
@@ -62,13 +62,13 @@
     },
     "position": {
       "label": "Current Position",
-      "value": "Fullstack Software Engineer Expert",
-      "description": "I develop and manage the CRM Platform at Dana, focusing on code quality, system reliability, and real business impact."
+      "value": "FDE Fullstack Software Engineer Expert",
+      "description": "Forward Deployed Engineer: product, code, data and reliability in one role. I build and run DANA's CRM ticketing platform end to end, from user needs to production."
     },
     "company": {
       "label": "Current Company",
       "value": "Dana (PT Aliansi Teknologi Indonesia)",
-      "description": "I currently work at Dana, handling the CRM Platform and helping build dependable systems and improve delivery quality."
+      "description": "I currently work at DANA, owning the CRM ticketing platform used by customer service teams."
     },
     "philosophy": {
       "label": "Philosophy",
@@ -93,18 +93,37 @@
     "timeline": [
       {
         "company": "Dana (PT Aliansi Teknologi Indonesia)",
-        "role": "Fullstack Software Engineer Expert",
+        "role": "FDE Fullstack Software Engineer Expert",
         "startDate": "November 2026",
         "endDate": "Present",
-        "overview": "Develop and manage the CRM Platform as a fullstack engineer, from solution design to production operations, so business teams can manage customer data and interactions reliably and at scale.",
+        "overview": "Build and operate DANA's internal CRM ticketing platform, which replaces a legacy vendor system: microservices, the agent console, Google Cloud infrastructure and the reporting data pipeline.",
         "responsibilities": [
-          "Design, build, and maintain CRM Platform features end-to-end, covering backend services, APIs, and frontend interfaces.",
-          "Manage customer data, segmentation, and integrations with internal and third-party systems, including communication channels and campaigns.",
-          "Keep the platform performant, reliable, and secure through code reviews, monitoring, incident handling, and continuous improvement.",
-          "Collaborate with product, business, and other engineering teams to turn requirements into fit-for-purpose technical solutions."
+          "Turn customer service needs into the product backlog and priorities.",
+          "Build the platform's services, APIs and agent console, including no-code builders for SLAs, automations, routing and forms.",
+          "Create and operate the Google Cloud platform (GKE, AlloyDB) as Terraform code, deployed with Argo CD.",
+          "Own security, quality gates and E2E testing before production releases."
         ],
-        "achievements": [],
-        "stack": []
+        "achievements": [
+          "Migrated the platform to Google Cloud: created the GKE clusters and the staging and production environments, all managed with Terraform and GitOps.",
+          "Built the reporting pipeline: AlloyDB to BigQuery with Datastream, transforming 3NF tables into a dimensional model for Metabase dashboards.",
+          "Set up monitoring and cost control: 30+ alert policies to Slack and budget alerts, defined in Terraform.",
+          "Load-tested production with k6 on 10 million tickets (API, inbound channels and webhooks, peak and soak runs) and fixed the bottlenecks found."
+        ],
+        "stack": [
+          "Java",
+          "Spring Boot",
+          "React",
+          "TypeScript",
+          "AlloyDB",
+          "Kafka",
+          "GKE",
+          "Terraform",
+          "Argo CD",
+          "BigQuery",
+          "Datastream",
+          "Metabase",
+          "k6"
+        ]
       },
       {
         "company": "Kawan Lama Group",
@@ -212,22 +231,37 @@
       {
         "title": "Backend",
         "description": "Hands-on backend implementation across enterprise systems, integrations, pricing engines, and platform services.",
-        "items": ["Ruby on Rails", ".NET", "C#", "Node.js", "Java", "PHP", "Perl", "Bash", "SQL"]
+        "items": [
+          "Ruby on Rails",
+          ".NET",
+          "C#",
+          "Node.js",
+          "Java",
+          "PHP",
+          "Perl",
+          "Bash",
+          "SQL",
+          "Spring Boot"
+        ]
       },
       {
         "title": "Frontend",
         "description": "Product-facing web interfaces for insurance and internal enterprise workflows, with Vue-based implementation experience.",
-        "items": ["Vue.js", "JavaScript"]
+        "items": ["Vue.js", "JavaScript", "React", "TypeScript"]
       },
       {
         "title": "Database",
         "description": "Designing and operating transactional and operational data layers for enterprise platforms and internal tooling.",
-        "items": ["PostgreSQL", "SQL Server", "MySQL", "Redis"]
+        "items": ["PostgreSQL", "SQL Server", "MySQL", "Redis", "AlloyDB", "BigQuery"]
       },
       {
         "title": "Infrastructure",
         "description": "Delivery pipelines, container platforms, observability, and production operations for business-critical systems.",
         "items": [
+          "Google Cloud",
+          "GKE",
+          "Terraform",
+          "Argo CD",
           "Docker",
           "Docker Swarm",
           "GitHub Actions",

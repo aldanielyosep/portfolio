@@ -41,7 +41,7 @@
     "phaseReady": "",
     "hero": {
       "name": "Daniel Yosep",
-      "title": "Engineering Manager dan Software Architect",
+      "title": "Forward Deployed Engineer · Fullstack, Cloud & Data",
       "intro": "Saya merancang dan memimpin produk digital yang scalable, menghubungkan eksekusi engineering yang kuat dengan dampak produk di area backend, platform, dan inisiatif AI.",
       "photoAlt": "Foto profil Daniel Yosep",
       "actions": {
@@ -55,7 +55,7 @@
   "about": {
     "kicker": "Tentang Saya",
     "title": "Membangun sistem yang andal dan mengembangkan tim yang konsisten memberikan hasil",
-    "summary": "Saya adalah Engineering Manager dengan pengalaman langsung dalam merancang dan membangun backend system yang scalable, memimpin tim lintas fungsi, serta mendorong standar engineering yang tinggi. Fokus saya adalah membangun arsitektur yang praktis, mengotomatisasi proses, dan meningkatkan produktivitas developer melalui pemanfaatan AI secara bijak.",
+    "summary": "Saya adalah Forward Deployed Engineer dengan latar belakang engineering management. Saya membawa sistem dari kebutuhan pengguna hingga produksi, mencakup produk, kode, infrastruktur cloud, dan data. Fokus saya adalah membangun arsitektur yang praktis, mengotomatisasi proses, dan meningkatkan produktivitas developer melalui pemanfaatan AI secara bijak.",
     "experience": {
       "label": "Pengalaman",
       "value": "{years} tahun, sejak Juli 2015",
@@ -63,13 +63,13 @@
     },
     "position": {
       "label": "Posisi Saat Ini",
-      "value": "Fullstack Software Engineer Expert",
-      "description": "Saya mengembangkan dan mengelola CRM Platform di Dana, dengan fokus pada kualitas kode, keandalan sistem, dan dampak nyata bagi bisnis."
+      "value": "FDE Fullstack Software Engineer Expert",
+      "description": "Forward Deployed Engineer: produk, kode, data, dan keandalan sistem dalam satu peran. Saya membangun dan menjalankan platform CRM ticketing DANA secara end to end, dari kebutuhan pengguna hingga produksi."
     },
     "company": {
       "label": "Perusahaan Saat Ini",
       "value": "Dana (PT Aliansi Teknologi Indonesia)",
-      "description": "Saat ini saya bekerja di Dana, menangani CRM Platform dan membantu membangun sistem yang andal serta meningkatkan kualitas delivery."
+      "description": "Saat ini saya bekerja di DANA dan memegang platform CRM ticketing yang dipakai tim layanan pelanggan."
     },
     "philosophy": {
       "label": "Philosophy",
@@ -94,18 +94,37 @@
     "timeline": [
       {
         "company": "Dana (PT Aliansi Teknologi Indonesia)",
-        "role": "Fullstack Software Engineer Expert",
+        "role": "FDE Fullstack Software Engineer Expert",
         "startDate": "November 2026",
         "endDate": "Sekarang",
-        "overview": "Mengembangkan dan mengelola CRM Platform sebagai fullstack engineer, mulai dari desain solusi hingga operasional produksi, agar tim bisnis dapat mengelola data dan interaksi pelanggan secara andal dan terukur.",
+        "overview": "Membangun dan mengoperasikan platform CRM ticketing internal DANA, pengganti sistem vendor lama: microservices, konsol agen, infrastruktur Google Cloud, dan pipeline data untuk reporting.",
         "responsibilities": [
-          "Merancang, membangun, dan memelihara fitur CRM Platform end-to-end, mencakup backend service, API, dan antarmuka frontend.",
-          "Mengelola data pelanggan, segmentasi, dan integrasi dengan sistem internal maupun pihak ketiga, termasuk kanal komunikasi dan campaign.",
-          "Menjaga performa, keandalan, dan keamanan platform melalui code review, monitoring, penanganan insiden, dan perbaikan berkelanjutan.",
-          "Berkolaborasi dengan product, bisnis, dan tim engineering lain untuk menerjemahkan kebutuhan menjadi solusi teknis yang tepat guna."
+          "Menerjemahkan kebutuhan tim layanan pelanggan menjadi backlog dan prioritas produk.",
+          "Membangun layanan, API, dan konsol agen, termasuk builder tanpa kode untuk SLA, otomasi, routing, dan form.",
+          "Membuat dan mengoperasikan platform Google Cloud (GKE, AlloyDB) sebagai kode Terraform, di-deploy dengan Argo CD.",
+          "Memegang keamanan, quality gate, dan pengujian E2E sebelum rilis ke produksi."
         ],
-        "achievements": [],
-        "stack": []
+        "achievements": [
+          "Memindahkan platform ke Google Cloud: membuat cluster GKE serta lingkungan staging dan produksi, semuanya dikelola dengan Terraform dan GitOps.",
+          "Membangun pipeline reporting: AlloyDB ke BigQuery dengan Datastream, mentransformasi tabel 3NF menjadi model dimensional untuk dashboard Metabase.",
+          "Menyiapkan monitoring dan kontrol biaya: 30+ kebijakan alert ke Slack dan alert budget, didefinisikan di Terraform.",
+          "Melakukan uji beban di produksi dengan k6 pada 10 juta tiket (API, channel masuk, dan webhook; uji puncak dan soak) dan memperbaiki bottleneck yang ditemukan."
+        ],
+        "stack": [
+          "Java",
+          "Spring Boot",
+          "React",
+          "TypeScript",
+          "AlloyDB",
+          "Kafka",
+          "GKE",
+          "Terraform",
+          "Argo CD",
+          "BigQuery",
+          "Datastream",
+          "Metabase",
+          "k6"
+        ]
       },
       {
         "company": "Kawan Lama Group",
@@ -213,22 +232,37 @@
       {
         "title": "Backend",
         "description": "Pengalaman implementasi backend secara langsung untuk enterprise system, integrasi, pricing engine, dan platform services.",
-        "items": ["Ruby on Rails", ".NET", "C#", "Node.js", "Java", "PHP", "Perl", "Bash", "SQL"]
+        "items": [
+          "Ruby on Rails",
+          ".NET",
+          "C#",
+          "Node.js",
+          "Java",
+          "PHP",
+          "Perl",
+          "Bash",
+          "SQL",
+          "Spring Boot"
+        ]
       },
       {
         "title": "Frontend",
         "description": "Pengalaman membangun antarmuka web untuk produk digital dan workflow internal enterprise, terutama dengan ekosistem Vue.",
-        "items": ["Vue.js", "JavaScript"]
+        "items": ["Vue.js", "JavaScript", "React", "TypeScript"]
       },
       {
         "title": "Database",
         "description": "Merancang dan mengelola data layer transaksional maupun operasional untuk platform enterprise dan tooling internal.",
-        "items": ["PostgreSQL", "SQL Server", "MySQL", "Redis"]
+        "items": ["PostgreSQL", "SQL Server", "MySQL", "Redis", "AlloyDB", "BigQuery"]
       },
       {
         "title": "Infrastructure",
         "description": "Pipeline delivery, platform container, observability, dan operational practices untuk sistem yang kritikal bagi bisnis.",
         "items": [
+          "Google Cloud",
+          "GKE",
+          "Terraform",
+          "Argo CD",
           "Docker",
           "Docker Swarm",
           "GitHub Actions",
